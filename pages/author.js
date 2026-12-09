@@ -205,7 +205,7 @@ export default function AuthorPage() {
               >
                 <span className="c-idx">[04]</span>
                 <span className="c-label">{AUTHOR.siteLabel}</span>
-                <span className="c-value">saketo.xo.je</span>
+                <span className="c-value">murane.gt.tc</span>
                 <span className="c-hint">ПЕРЕЙТИ →</span>
               </a>
             </div>
