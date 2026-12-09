@@ -4,11 +4,11 @@ import Head from 'next/head';
 import Layout from '../components/Layout';
 
 const AUTHOR = {
-  username: 'muruh1ta',
+  username: '@muruh1ta',
   displayName: 'Mur Kiratu',
   discordId: '1018113109346504744',
   email: 'murkilanki@gmail.com',
-  avatar: 'https://media1.tenor.com/m/sleESnJc5bEAAAAd/oshi-no-ko-season-2.gif',
+  avatar: 'https://s.fotora.ru/c2e4776ec3878c1d.jpeg',
   roles: ['ADMIN', 'DEVELOPER'],
   bio: 'Создатель и хранитель FIB Forms. Пишу код, чтобы заявки уходили туда, куда нужно, а не в никуда.',
   site: 'https://murane.gt.tc/',
