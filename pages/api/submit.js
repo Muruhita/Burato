@@ -87,7 +87,7 @@ const LEAVE_ROLE_MAP = {
 const DIRECTOR_ROLE = '1274110499377778755';
 const DEP_DIRECTOR_ROLE = '1274110499377778756';
 const HIGH_STAFF_ROLE = '1274110499356934211';
-const FNA_ROLE = '1274110499356934207';
+const FNA_ROLE = '1385530645186613311';
 const UKMB_ROLES = [DIRECTOR_ROLE, DEP_DIRECTOR_ROLE];
 
 const TYPE_TOGGLES = ['promotion', 'transfer', 'report', 'highrank', 'resignation', 'reinstatement', 'transferToFib', 'weaponRequest', 'withdrawal', 'hiring', 'claim', 'leave', 'db', 'ukmb', 'exam'];
