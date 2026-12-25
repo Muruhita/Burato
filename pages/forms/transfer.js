@@ -38,7 +38,7 @@ export default function TransferForm() {
   const showCidFields = targetDept === 'cid';
   const showFaFields = targetDept === 'fa';
   const isSameDepartment = currentDept && targetDept && currentDept === targetDept;
-  const isFaRankValid = targetDept !== 'fa' || (targetDept === 'fa' && rankNum >= 5);
+  const isFaRankValid = targetDept !== 'fa' || (targetDept === 'fa' && rankNum >= 3);
 
   useEffect(() => {
     Promise.all([fetch('/api/me').then(res => res.json()), fetch('/api/profile').then(res => res.json())]).then(([meData, profileData]) => {
@@ -54,7 +54,7 @@ export default function TransferForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (isSameDepartment) { alert('❌ Нельзя перевестись в тот же отдел!'); return; }
-    if (!isFaRankValid) { alert('❌ Для перевода в FA необходим ранг 5 или выше!'); return; }
+    if (!isFaRankValid) { alert('❌ Для перевода в FA необходим ранг 3 или выше!'); return; }
     if (showCidFields && (!formData.cidExperience || !formData.cidExamples || !formData.cidServers || !formData.cidKnowledge || !formData.cidLawKnowledge)) { alert('❌ Заполните все вопросы для CID!'); return; }
     if (showFaFields && (!formData.faRules || !formData.faPrevious)) { alert('❌ Заполните все вопросы для FA!'); return; }
 
@@ -115,7 +115,7 @@ export default function TransferForm() {
               </select>
             </div>
             {isSameDepartment && <div className="warn">❌ НЕЛЬЗЯ ПЕРЕВЕСТИСЬ В ТОТ ЖЕ ОТДЕЛ</div>}
-            {targetDept === 'fa' && !isFaRankValid && <div className="warn">❌ ДЛЯ ПЕРЕВОДА В FA НЕОБХОДИМ РАНГ 5+</div>}
+            {targetDept === 'fa' && !isFaRankValid && <div className="warn">❌ ДЛЯ ПЕРЕВОДА В FA НЕОБХОДИМ РАНГ 3+</div>}
             <div className="field-block">
               <label className="lbl">Причина перевода</label>
               <textarea className="field" required value={formData.reason} onChange={(e) => setFormData({ ...formData, reason: e.target.value })} rows="4" placeholder="Опишите причину..." />
